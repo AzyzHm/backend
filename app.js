@@ -20,7 +20,7 @@ app.use((req, res, next) => {
 app.use("/api/tasks",taskRouter);
 app.use("/api/auth", authRouter);
 
-app.use(errorHandler)
 app.use(notFoundHandler)
+app.use(errorHandler)
 
 export default app;
